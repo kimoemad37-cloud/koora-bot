@@ -1,1 +1,1 @@
-worker: python koora_a_v50-735213f6.py
+web: python koora_a_v50-e6c233c9.py
